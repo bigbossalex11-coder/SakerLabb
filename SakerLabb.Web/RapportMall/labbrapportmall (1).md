@@ -87,3 +87,5 @@ Bevis efter:
 Om du valt att inte åtgärda ett fynd, skriv ned tre saker per bortval: risken, motivet och den kompenserande kontrollen. Sätt gärna ett datum för omprövning.
 
 *Skriv här, eller skriv "inga bortval".*
+
+111
